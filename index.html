@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Animation ampèremètre</title>
+  <script src="https://unpkg.com/@ruffle-rs/ruffle"></script>
+  <style>
+    html,body{margin:0;width:100%;height:100%;background:#fff;overflow:hidden;font-family:Arial,sans-serif}
+    #player{width:100%;height:100%;display:flex;align-items:center;justify-content:center}
+    ruffle-player{max-width:100%;max-height:100%;width:100%;height:100%;}
+  </style>
+</head>
+<body>
+  <div id="player" aria-label="Animation interactive sur l'ampèremètre"></div>
+  <script>
+    window.addEventListener('DOMContentLoaded', function () {
+      const ruffle = window.RufflePlayer.newest();
+      const player = ruffle.createPlayer();
+      player.style.width = '100%';
+      player.style.height = '100%';
+      document.getElementById('player').appendChild(player);
+      player.ruffle().load('animation_ampèremetre.swf');
+    });
+  </script>
+</body>
+</html>
