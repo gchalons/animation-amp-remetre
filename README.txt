@@ -2,7 +2,7 @@ ANIMATION AMPEREMETRE - VERSION WEB
 
 Contenu :
 - index.html : page web à intégrer dans Genially
-- animation_ampèremetre.swf : animation originale extraite du fichier .ruf
+- animation_amperemetre.swf : animation originale extraite du fichier .ruf
 
 IMPORTANT :
 La page utilise Ruffle depuis son CDN officiel via un script externe.
